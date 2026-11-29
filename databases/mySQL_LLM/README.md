@@ -1,4 +1,4 @@
-# MySQL Query Assistant
+# MySQL Query Assistant - IMPORTANT
 
 A small local web application for asking natural-language questions about rows
 in a MySQL table. The frontend is served by FastAPI, the backend reads a limited
